@@ -1,5 +1,3 @@
-# Installation on FreeBSD
-
 Disclaimer: I copied most of this tutorial from [Bazarr](https://github.com/morpheus65535/bazarr/wiki/Installation-FreeBSD).
 
 ## Installing Addarr on FreeBSD
