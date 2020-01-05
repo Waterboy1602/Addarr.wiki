@@ -6,6 +6,7 @@ Disclaimer: I copied most of this tutorial from [Bazarr](https://github.com/morp
 * `cd /usr/local`
 * Clone the repository using `git clone https://github.com/Waterboy1602/Addarr.git` (this will download the files to /usr/local/Addarr)
 * `cd Addarr`
+* Rename `config_example.yaml` to `config.yaml` and edit the file to your configuration
 * Install Python requirements using `pip install -r requirements.txt --upgrade`
 * Check if it works with `python3.6 addarr.py`. You should see _Start chatting with Addarr in Telegram_
 
