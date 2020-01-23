@@ -33,7 +33,7 @@ Type=simple
 ExecStart=/usr/bin/python /opt/addarr/addarr.py
 KillSignal=SIGINT
 TimeoutStopSec=20
-SyslogIdentifier=bazarr
+SyslogIdentifier=addarr
 ExecStartPre=/bin/sleep 30
 
 [Install]
