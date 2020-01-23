@@ -19,19 +19,18 @@ This is a systemd service file created by users in a guide of [Bazarr](https://g
 You have to create a `addarr.service` file in `/etc/systemd/system` that would contain the following text:
 ```
 [Unit]
-Description=Bazarr Daemon
+Description=Addarr Daemon
 After=syslog.target network.target
-# After=syslog.target network.target sonarr.service radarr.service
 
 [Service]
-WorkingDirectory=/opt/bazarr/
+WorkingDirectory=/opt/addarr/
 User=your_user(username of your choice)
 Group=your_group(group of your choice)
 UMask=0002
 Restart=on-failure
 RestartSec=5
 Type=simple
-ExecStart=/usr/bin/python /opt/bazarr/bazarr.py
+ExecStart=/usr/bin/python /opt/addarr/addarr.py
 KillSignal=SIGINT
 TimeoutStopSec=20
 SyslogIdentifier=bazarr
@@ -47,8 +46,8 @@ This is an init upstart file. It assumes you've installed Addarr in `/opt/addarr
 
 You have to create an addarr.conf file in /etc/init/. `sudo nano /etc/init/addarr.conf` The file would contain the following text:
 ```
-description "Upstart Script to run Bazarr as a service on Ubuntu/Debian based systems, as well as others"
-author "A Bazarr User"
+description "Upstart Script to run Addarr as a service on Ubuntu/Debian based systems, as well as others"
+author "A Addarr User"
 
 #Set user and group for the process if desired
 #setuid myUserID
@@ -67,6 +66,6 @@ script
         . /etc/default/locale
         export LANG
     fi
-    exec python /opt/bazarr/bazarr.py
+    exec python /opt/addarr/addarr.py
 end script
 ```
