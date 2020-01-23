@@ -1,4 +1,4 @@
-Disclaimer: I copied most of this tutorial from [Bazarr](https://github.com/morpheus65535/bazarr/wiki/Installation-FreeBSD). So all credits for this guide go to the creator/developer of Bazarr.
+Disclaimer: I copied most of this tutorial from [Bazarr](https://github.com/morpheus65535/bazarr/wiki/Installation-Running-from-Source). So all credits for this guide go to the creator/developer of Bazarr.
 
 ## Clone Addarr repository
 * Install [GIT](https://git-scm.com/).
