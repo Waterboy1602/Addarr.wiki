@@ -1,4 +1,4 @@
-Disclaimer: I copied most of this tutorial from [Bazarr](https://github.com/morpheus65535/bazarr/wiki/Installation-FreeBSD).
+Disclaimer: I copied most of this tutorial from [Bazarr](https://github.com/morpheus65535/bazarr/wiki/Installation-FreeBSD). So all credits for this guide go to the creator/developer of Bazarr.
 
 ## Installing Addarr on FreeBSD
 * Install the required software `pkg update && pkg install git python36 py36-pip`
