@@ -16,7 +16,7 @@ Disclaimer: I copied most of this tutorial from [Bazarr](https://github.com/morp
 This is a systemd service file created by users in a guide of [Bazarr](https://github.com/morpheus65535/bazarr/wiki/systemd-service-file-for-Debian-Ubuntu). It assumes you've installed Addarr in `/opt/addarr`.
 
 You have to create a `addarr.service` file in `/etc/systemd/system` that would contain the following text:
-```unit 
+```
 [Unit]
 Description=Bazarr Daemon
 After=syslog.target network.target
@@ -45,7 +45,7 @@ Then you need to enable the service using `sudo systemctl enable addarr`
 This is an init upstart file. It assumes you've installed Addarr in `/opt/addarr`
 
 You have to create an addarr.conf file in /etc/init/. `sudo nano /etc/init/addarr.conf` The file would contain the following text:
-```Kotlin
+```
 description "Upstart Script to run Bazarr as a service on Ubuntu/Debian based systems, as well as others"
 author "A Bazarr User"
 
