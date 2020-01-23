@@ -12,6 +12,7 @@ Disclaimer: I copied most of this tutorial from [Bazarr](https://github.com/morp
 * You can now start addarr via `python addarr.py` to start Addarr.
 
 ## Autostart for Debian/Ubuntu
+There are two possible ways to achieve this. You could use `systemd` or `upstart`.
 ### systemd 
 This is a systemd service file created by users in a guide of [Bazarr](https://github.com/morpheus65535/bazarr/wiki/systemd-service-file-for-Debian-Ubuntu). It assumes you've installed Addarr in `/opt/addarr`.
 
