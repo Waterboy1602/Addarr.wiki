@@ -1,6 +1,6 @@
 Disclaimer: I copied most of this tutorial from [Bazarr](https://github.com/morpheus65535/bazarr/wiki/Installation-FreeBSD). So all credits for this guide go to the creator/developer of Bazarr.
 
-# Clone Addarr repository
+## Clone Addarr repository
 * Install [GIT](https://git-scm.com/).
 * Install Python 3.6 or greater (latest is good) from [this link](https://www.python.org/downloads/) and make sure to check the box to have Python directory added to the system path variable.
 * Open up CMD and go to the folder you want to install addarr. Do not use `C:\Program Files` or `C:\Program Files (x86)` as you could run into strange issues. Something like `C:\addarr` is a better choice.
@@ -9,7 +9,7 @@ Disclaimer: I copied most of this tutorial from [Bazarr](https://github.com/morp
 * Install Python requirements using `pip install -r requirements.txt`.
 * You can now start addarr via `python addarr.py`.
 
-# Autostart using NSSM
+## Autostart using NSSM
 1. Download the latest NSSM from [https://nssm.cc/download](https://nssm.cc/download). It is recommended to grab the prerelease due to a slight issue with the Windows 10 Creators Update.
 2. Either place the downloaded NSSM binary in `C:\Windows\System32`, or add it to your PATH. This is to allow you to use NSSM from any location.
 3. Run `cmd` as an Administrator and use the command `nssm install addarr`
