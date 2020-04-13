@@ -12,11 +12,8 @@ Disclaimer: I copied most of this tutorial from [Bazarr](https://github.com/morp
 
 ## Starting on boot
 * A user need to be created for Addarr to run as a daemon, the script is written for a user called addarr but this can be changed by modifying `addarr_user="addarr"` in /etc/rc.conf. In FreeBSD you can create a user by the command `adduser`.
-
 * Change permission on Addarr directory by running the following command: `chown -R addarr_user /usr/local/share/Addarr` where addarr_user is the user you've created.
-
 * `nano /usr/local/etc/rc.d/addarr`
-
 * Enter this:
 ```
 #!/bin/sh
