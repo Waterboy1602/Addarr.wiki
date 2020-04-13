@@ -1,5 +1,7 @@
 Disclaimer: I copied most of this tutorial from [Bazarr](https://github.com/morpheus65535/bazarr/wiki/Installation-FreeBSD). So all credits for this guide go to the creator/developer of Bazarr.
 
+Apparently this script is pretty scrappy. It does let Addarr start for me and that's all it should do at the end ;)
+
 ## Installing Addarr on FreeBSD
 * Install the required software `pkg update && pkg install git python3X py3X-pip`. Where the X is replaced with the Python3 version you use to run Addarr
 * You can check if Python and Pip are installed correctly with these commands: `python --version` `pip --version`
