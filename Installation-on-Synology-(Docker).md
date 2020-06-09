@@ -8,7 +8,7 @@ Tested on Synology DS918+ with DSM 6.2.3-25426 on Docker
 3. Put the `config.yaml` and `chatid.txt` into your config folder.  _––– ex. `VOLUME1/Configs/Addarr`_
 4. Modify the `config.yaml` file to your configuration 
 
-   These are just the important fields! Although, do include your other configs if necessary.
+   These are the important fields! Although, do include your other configs if necessary.
 >  For Sonarr & Radarr
 > *     addr: <?????>
 > *     apikey: <?????>
