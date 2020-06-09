@@ -1,4 +1,5 @@
-Tested on Synology DS918+ with DSM 6.2.3-25426 -–– A working Telegram Bot inside a Group Chat
+Tested on Synology DS918+ with DSM 6.2.3-25426 on Docker 
+* This is a working Telegram Bot inside a Group Chat
 * Please note that this is without Transmission configs (which you could easily connect it through the config file in step 4)
 
 ## Instructions for Docker GUI
