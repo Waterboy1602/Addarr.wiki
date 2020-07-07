@@ -1,6 +1,8 @@
 Tested on Synology DS918+ with DSM 6.2.3-25426 on Docker 
 * This is a working Telegram Bot inside a Group Chat
 * Please note that this is without Transmission configs (which you could easily connect it through the config file in step 4)
+* If you would rather use the command-line, follow the steps on the [Installation on Docker](https://github.com/Waterboy1602/Addarr/wiki/Installation-on-Docker) page.
+
 
 ## Instructions for Docker GUI
 1. Go to **Package Manager**, install `Node.js v4` (and `Docker`, if it's not installed)
