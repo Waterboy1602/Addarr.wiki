@@ -8,8 +8,11 @@ Disclaimer: I copied most of this tutorial from [Bazarr](https://github.com/morp
 * `cd` to the folder of your choosing.
 * Run `git clone https://github.com/Waterboy1602/Addarr.git`.
 * Install Python requirements using `pip install -r requirements.txt`.
+    * (Raspbian) It can happen that `pip` doens't work. If so, try `pip 3` instead.
     * (Raspbian) Don't worry about `lxml` not being installed at this step, you have installed the module through `apt-get` anyway.
-* You can now start addarr via `python addarr.py` to start Addarr.
+* You can now start Addarr via `python addarr.py`  
+_If `python addarr.py` doesn't work, try starting it with `python3 addarr.py`._
+
 
 ## Autostart for Debian/Ubuntu
 There are two possible ways to achieve this. You could use `systemd` or `upstart`.
