@@ -16,7 +16,7 @@ Disclaimer: I copied most of this tutorial from [Bazarr](https://github.com/morp
 4. A GUI should pop up. Use the following configuration 
     * Path: Should be the location to your Python 3.8 executable. Example: `C:\Python38\python.exe`
     * Startup Directory: Should be the location of your Python38 folder. Example: `C:\Python38`
-    * Arguments: Should be the location of your addarr.py file. Example: `C:\addarr\addarr.py`
+    * Arguments: Should be the location of your addarr.py file. Example: `C:\addarr\src\addarr.py`
         * Please note that running Addarr from the `Program Files` or `Program Files (x86)` directories may cause issues.
 5. Under `Process Tab`, make sure to uncheck `Console Windows`.
 6. Click the `Install Service` button
