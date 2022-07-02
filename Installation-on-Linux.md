@@ -33,7 +33,7 @@ UMask=0002
 Restart=on-failure
 RestartSec=5
 Type=simple
-ExecStart=/usr/bin/python /opt/addarr/addarr.py
+ExecStart=/usr/bin/python /opt/addarr/src/addarr.py
 KillSignal=SIGINT
 TimeoutStopSec=20
 SyslogIdentifier=addarr
@@ -69,6 +69,6 @@ script
         . /etc/default/locale
         export LANG
     fi
-    exec python /opt/addarr/addarr.py
+    exec python /opt/addarr/src/addarr.py
 end script
 ```
